@@ -1,0 +1,60 @@
+Portfolio Website for Dilshan Tennakoon
+Elite Powerlifter & Fitness Trainer
+This document outlines the architecture, layout, and visual execution of a premium, modern portfolio website tailored to highlight your career as a professional powerlifter, your national winnings, and your personal coaching services.
+
+NOTE
+
+The design will strictly follow a high-end Black and Dark Blue color palette to create an intense, energetic, and professional fitness atmosphere. We will use vanilla HTML, CSS, and JS for a fast, responsive, and dynamic user experience without heavy frameworks.
+
+User Review Required
+IMPORTANT
+
+Please review the chosen sections and the color palette below. Let me know if you are satisfied with this structure or if you want to add/remove specific sections before we start coding.
+
+Mockup Aesthetic(A generated concept showing the dark, cinematic, high-contrast aesthetic we will achieve)
+
+Proposed Changes
+We will build the site from scratch inside your d:\Dilshan Portfolio directory.
+
+Structural Files
+[NEW] 
+index.html
+The main structure of the single-page application containing all the relevant sections.
+
+Hero Section: High-impact introduction with a cinematic background, your name, titles ("Professional Powerlifter & Fitness Trainer"), and a primary Call to Action (CTA) button leading to the contact section.
+About Me: A powerful narrative about your journey, dedication to powerlifting, and your role as a fitness influencer.
+Winnings & Achievements: A dynamic grid or timeline highlighting your:
+Powerlifting Winnings
+National Championships
+Coaching Services: A dedicated, highlighted section emphasizing your Custom Personal Coaching and fitness training programs to help clients achieve their specific goals.
+Contact & Goals: A sleek, fully responsive contact form where potential clients and sponsors can reach out to you directly.
+[NEW] 
+style.css
+The stylesheet that brings the "WOW" factor.
+
+Color Palette:
+Pure Black (#0a0a0a) background for depth.
+Dark Blue (#0f2027 to #2c5364) gradients for accents and premium feels.
+Bright energetic Blue (#00f0ff or similar) for hover states, buttons, and glowing text.
+Typography: Modern, aggressive but clean fonts (e.g., Google Fonts 'Oswald' for headers, 'Inter' for body text).
+Animations: Subtle scroll-reveal animations, glowing hover effects on buttons, and smooth transitions on achievement cards.
+[NEW] 
+script.js
+Logic for an interactive experience.
+
+Smooth scrolling for navigation links.
+Interactive scroll animations (using the Intersection Observer API) to make elements fade and slide into place as the user scrolls.
+Basic form validation for the contact section before submission.
+Open Questions
+CAUTION
+
+Please provide your feedback on the following so we can get started:
+
+Images: I generated a mockup placeholder image above. Do you have your own high-quality photos (of you lifting or coaching) that you want to use, or should I use premium stock/AI placeholders for now?
+Contact Form: Do you want the contact form to actually send emails to you? If so, we can use a free service like Web3Forms (requires no server code, just your email address).
+Specific Details: If you have exact text for your "National Winnings" or "About Me", feel free to share them later as we build, or I can generate professional placeholder text that you can easily edit later.
+Verification Plan
+Automated/Manual Verification
+I will construct the files locally.
+I will open the site in a local browser (or provide instructions for you to do so) to verify responsiveness, layout functionality, and visual impact across mobile and desktop sized screens.
+Ensure all animations run smoothly without lag.

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dilshan Tennakoon | Elite Powerlifter & Fitness Trainer</title>
+    <meta name="description"
+        content="Official portfolio of Dilshan Tennakoon, Professional Powerlifter, National Champion, and Fitness Trainer. Offering personal coaching and fitness programs.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@500;700&display=swap"
+        rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">DILSHAN<span>.</span></a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#winnings">Winnings</a>
+                <a href="#coaching">Coaching</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="hamburger">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content hidden">
+            <div class="hero-text-col">
+                <h2 class="hero-subtitle">Professional Powerlifter & Fitness Trainer</h2>
+                <h1 class="hero-title">Dilshan Tennakoon</h1>
+                <p class="hero-text">Transforming bodies and breaking records. Join me to unleash your true potential
+                    and achieve unparalleled strength.</p>
+                <div class="hero-buttons">
+                    <a href="#coaching" class="btn btn-primary">Train With Me</a>
+                    <a href="#winnings" class="btn btn-outline">My Legacy</a>
+                </div>
+            </div>
+            <div class="hero-image-col">
+                <div class="hero-profile-frame">
+                    <img src="assets/images/professional.png" alt="Dilshan Tennakoon" class="hero-profile-img">
+                    <div class="hero-profile-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper hidden">
+                    <img src="assets/images/deadlift.jpeg" alt="Dilshan Tennakoon Deadlifting" class="about-img">
+                    <div class="glow-effect"></div>
+                </div>
+                <div class="about-text hidden">
+                    <h2 class="section-title">Beyond the <span>Barbell</span></h2>
+                    <p>I am Dilshan Tennakoon, a professional powerlifter, national champion, and dedicated fitness
+                        trainer. My journey in fitness is not just about lifting heavy weights; it’s about discipline,
+                        consistency, and pushing past physical and mental barriers.</p>
+                    <p>As a fitness influencer, my goal is to inspire others to take control of their health and
+                        strength. Whether on the platform competing at a national level or in the gym coaching clients,
+                        my philosophy remains the same: <strong>Hard work yields undeniable results.</strong></p>
+                    <div class="stats-row">
+                        <div class="stat-box">
+                            <i class="ph ph-barbell"></i>
+                            <h3>Elite</h3>
+                            <p>Powerlifter</p>
+                        </div>
+                        <div class="stat-box">
+                            <i class="ph ph-users"></i>
+                            <h3>50+</h3>
+                            <p>Clients Transformed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Winnings & Achievements Section -->
+    <section id="winnings" class="winnings">
+        <div class="container">
+            <div class="section-header hidden">
+                <h2 class="section-title">Championship <span>Pedigree</span></h2>
+                <p>A legacy built on sweat, chalk, and broken records.</p>
+            </div>
+
+            <div class="winnings-grid">
+                <!-- Powerlifting Winnings Box -->
+                <div class="winning-card hidden">
+                    <div class="card-icon">
+                        <i class="ph ph-trophy"></i>
+                    </div>
+                    <h3>Powerlifting Achievements</h3>
+                    <ul class="achievement-list">
+                        <li><i class="ph ph-check-circle"></i> Dominant force in regional heavyweight classes.</li>
+                        <li><i class="ph ph-check-circle"></i> Multiple local platform records broken.</li>
+                        <li><i class="ph ph-check-circle"></i> Recognized for flawless technical execution.</li>
+                        <li><i class="ph ph-check-circle"></i> Steadfast progression targeting world limits.</li>
+                    </ul>
+                    <!-- Photo Gallery -->
+                    <div class="achievement-gallery">
+                        <div class="gallery-item"
+                            onclick="openLightbox('assets/images/champion 2.jpeg', 'Powerlifting Championship')">
+                            <img src="assets/images/champion 2.jpeg" alt="Championship Moment">
+                            <div class="gallery-overlay">
+                                <i class="ph ph-eye"></i>
+                                <span>View Image</span>
+                            </div>
+                        </div>
+                        <div class="gallery-item"
+                            onclick="openLightbox('assets/images/champion 3.jpeg', 'Championship Win')">
+                            <img src="assets/images/champion 3.jpeg" alt="Championship Win">
+                            <div class="gallery-overlay">
+                                <i class="ph ph-eye"></i>
+                                <span>View Image</span>
+                            </div>
+                        </div>
+                        <div class="gallery-item" onclick="openLightbox('assets/images/wining.jpeg', 'Victory Moment')">
+                            <img src="assets/images/wining.jpeg" alt="Victory Moment">
+                            <div class="gallery-overlay">
+                                <i class="ph ph-eye"></i>
+                                <span>View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- National Winnings Box -->
+                <div class="winning-card hidden" style="transition-delay: 200ms;">
+                    <div class="card-icon">
+                        <i class="ph ph-medal"></i>
+                    </div>
+                    <h3>National Winnings</h3>
+                    <ul class="achievement-list">
+                        <li><i class="ph ph-check-circle"></i> National Level Powerlifting Champion.</li>
+                        <li><i class="ph ph-check-circle"></i> Gold medalist in competitive deadlift category.</li>
+                        <li><i class="ph ph-check-circle"></i> Nationally recognized athletic performance.</li>
+                        <li><i class="ph ph-check-circle"></i> Earning state and national accolades annually.</li>
+                    </ul>
+                    <!-- Photo Gallery -->
+                    <div class="achievement-gallery">
+                        <div class="gallery-item"
+                            onclick="openLightbox('assets/images/champion 1.jpeg', 'National Championship')">
+                            <img src="assets/images/champion 1.jpeg" alt="National Championship">
+                            <div class="gallery-overlay">
+                                <i class="ph ph-eye"></i>
+                                <span>View Image</span>
+                            </div>
+                        </div>
+                        <div class="gallery-item"
+                            onclick="openLightbox('assets/images/championship.jpeg', 'Championship Victory')">
+                            <img src="assets/images/championship.jpeg" alt="Championship Victory">
+                            <div class="gallery-overlay">
+                                <i class="ph ph-eye"></i>
+                                <span>View Image</span>
+                            </div>
+                        </div>
+                        <div class="gallery-item"
+                            onclick="openLightbox('assets/images/deadlift 11.jpeg', 'Deadlift Competition')">
+                            <img src="assets/images/deadlift 11.jpeg" alt="Deadlift Competition">
+                            <div class="gallery-overlay">
+                                <i class="ph ph-eye"></i>
+                                <span>View Image</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coaching & Services Section -->
+    <section id="coaching" class="coaching">
+        <div class="container">
+            <div class="coaching-wrapper">
+                <div class="coaching-text hidden">
+                    <h2 class="section-title">Personal <span>Coaching</span></h2>
+                    <p class="coaching-subtitle">Transform your physique and strength under expert guidance.</p>
+                    <p>Every body is unique, and so is every fitness journey. As a professional trainer, I don't believe
+                        in cookie-cutter programs. My personal coaching provides you with a custom blueprint designed
+                        specifically for your goals, whether that’s shedding body fat, building massive strength, or
+                        preparing for your first powerlifting meet.</p>
+
+                    <div class="services-list">
+                        <div class="service-item">
+                            <i class="ph-fill ph-check-circle"></i>
+                            <div>
+                                <h4>Customized Workout Plans</h4>
+                                <p>Tailored strictly to your body type, goals, and experience level.</p>
+                            </div>
+                        </div>
+                        <div class="service-item">
+                            <i class="ph-fill ph-check-circle"></i>
+                            <div>
+                                <h4>Nutritional Guidance</h4>
+                                <p>Science-backed dietary protocols to fuel your workouts and optimize recovery.</p>
+                            </div>
+                        </div>
+                        <div class="service-item">
+                            <i class="ph-fill ph-check-circle"></i>
+                            <div>
+                                <h4>1-on-1 Form Check & Mentorship</h4>
+                                <p>Direct support to ensure safe execution and consistent motivation.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="coaching-image hidden">
+                    <img src="assets/images/coaching.png" alt="Dilshan Tennakoon Coaching" class="coaching-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Goals Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+
+                <div class="contact-info hidden">
+                    <h2 class="section-title">Let's Crush Your <span>Goals</span></h2>
+                    <p>My ultimate goal is to bridge the gap between where you are and where you want to be. I am
+                        committed to instilling discipline, building monumental strength, and creating lasting lifestyle
+                        changes for my clients.</p>
+                    <p>Are you ready to commit? Reach out for coaching inquiries, business collaborations, or
+                        sponsorships.</p>
+
+                    <div class="contact-methods">
+                        <div class="method">
+                            <i class="ph ph-envelope-simple"></i>
+                            <span>dilwork98@gmail.com</span>
+                        </div>
+                        <div class="method">
+                            <i class="ph ph-instagram-logo"></i>
+                            <span>@dilshan.fitness</span>
+                        </div>
+                        <div class="method">
+                            <i class="ph ph-phone"></i>
+                            <a href="tel:+94 771014046" class="method-link">+94 771014046</a>
+                        </div>
+                        <div class="method">
+                            <i class="ph ph-map-pin"></i>
+                            <span>Based in Sri Lanka</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper hidden">
+                    <form id="contactForm" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                        <!-- Replace with your Web3Forms Access Key later -->
+                        <input type="hidden" name="access_key" value="1df31db6-36ea-42fd-b5ed-346757675d50">
+                        <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="inquiry">Type of Inquiry</label>
+                            <select id="inquiry" name="inquiry">
+                                <option value="coaching">Personal Coaching</option>
+                                <option value="business">Business / Sponsorship</option>
+                                <option value="general">General Question</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="5" required
+                                placeholder="Tell me about your current goals..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">Send Message <i
+                                class="ph ph-paper-plane-right"></i></button>
+                        <div id="result" style="margin-top: 15px; font-weight: 500;"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>DILSHAN<span>.</span></h2>
+                <p>Elite Powerlifter & Transformative Fitness Trainer</p>
+            </div>
+            <div class="footer-socials">
+                <a href="#"><i class="ph ph-facebook-logo"></i></a>
+                <a href="#"><i class="ph ph-instagram-logo"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Dilshan Tennakoon. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <button class="lightbox-close" onclick="closeLightbox()"><i class="ph ph-x"></i></button>
+            <img id="lightbox-img" src="" alt="">
+            <p id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
